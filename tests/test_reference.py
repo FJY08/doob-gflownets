@@ -48,6 +48,35 @@ def test_tables_and_diagnostics():
     assert len(gaps) == 28 and all(x["delta_pp"] == 0 for x in gaps if x["method"] == "ppo")
 
 
+def test_long_code_endpoints():
+    rows = read("ecc/longer.csv")
+    settings = {("c0", "1"), ("c0", "8"), ("ppo", ""), ("ga", "")}
+    assert len(rows) == 24
+    assert all(r["updates"] == "5000" and r["training_proposals"] == "160000" for r in rows)
+    for length in ("192", "256"):
+        runs = group([r for r in rows if r["length"] == length], "method", "ratio")
+        assert set(runs) == settings
+        for batch in runs.values():
+            assert sorted(r["seed"] for r in batch) == ["97271", "97272", "97273"]
+
+    longer = list(dict(table(13))["_longer"])
+    assert len(longer) == 8
+    c8 = next(r for r in longer if r["length"] == "192" and r["ratio"] == "8")
+    assert c8["mean_valid_calibration_bler_mean"] == pytest.approx(0.084070245425)
+    assert c8["degree_entropy_bits_mean"] == pytest.approx(4.30156038657)
+    assert c8["valid_mean"] == 64
+
+    selected = list(dict(table(14))[""])
+    assert [(r["method"], r["ratio"]) for r in selected] == [("c0", "8"), ("ppo", ""), ("ga", "")]
+    assert all(r["length"] == "256" and r["updates"] == "5000" for r in selected)
+    assert [r["selected_test_bler_mean"] for r in selected] == pytest.approx(
+        [0.062856674194, 0.053539911906, 0.051640828451]
+    )
+    assert [r["selected_test_bler_sd"] for r in selected] == pytest.approx(
+        [0.000609313559, 0.001399862771, 0.001687701067]
+    )
+
+
 def test_diversity():
     rng = np.random.default_rng(7)
     batch = rng.integers(0, 2, (8, 8, 16))

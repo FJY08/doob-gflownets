@@ -49,12 +49,14 @@ For the two editable diagrams, compile the corresponding .tex file from [plottin
 | 10 | Slope error and response interventions at 96 | [Interventions](results/slopes/intervention_means.csv), [per-run TV and KL](results/slopes/components.csv) |
 | 11 | Convex slope error by training bound | [Per bound](results/slopes/per_bound.csv), far OOD at 48.5, 49, …, 96 |
 | 12 | TF-Bind-8 | [Exact metrics](results/tfbind8/per_seed_metrics.csv) |
-| 13 | QC-LDPC overview | [ECC results](results/ecc), including [matched-quality subsets](results/ecc/quality_band.csv) |
-| 14 | Length 256, 1,000 updates | [Longer codes](results/ecc/longer.csv), three seeds per setting. The same file includes length 192 at 5,000 updates. |
+| 13 | QC-LDPC overview | [ECC results](results/ecc), including [matched-quality subsets](results/ecc/quality_band.csv) and [both longer codes](results/ecc/longer.csv) at 5,000 updates over three seeds |
+| 14 | Length 256, 5,000 updates | [Selected-code test BLER](results/ecc/longer.csv) for Convex Doob at 8×, PPO and GA. The Table 13 export also includes Convex at 1×. |
 | 15 | Lifting and training simulation noise | [Noise controls](results/ecc/noise.csv), one training seed |
 | 16 | Candidate counts, actual frames and runtime | [Resource records](results/ecc/timing.csv), training counters exclude initialization and monitoring, recorded wall time includes both |
 | 17 | Conditioned vs. independent backward policies | [Paired TV](results/doob_pb.csv), five seeds on each of four maps per row |
 
 Algorithms 1 and 2 are implemented through the [policy heads](../src/doob_gfn/potentials/__init__.py) and [trajectory sampler and TB update](../src/doob_gfn/finite/training.py). The [5 × 5 example](../examples/tiny_hypergrid.py) runs the loop end to end.
 
-The 4D and TF-Bind-8 results use full terminal probabilities. The 8D TV is computed on reward histograms. In QC-LDPC, quality is measured on the selected code, while degree entropy and the two-round Weisfeiler–Lehman Vendi score use all 64 raw proposals. [Aggregation code](../analysis/aggregate.py) averages repeats within seeds before calculating sample standard deviations.
+For Appendix F.11, run `python scripts/reproduce.py --table 13` for `table_13_longer.csv` and `python scripts/reproduce.py --table 14` for `table_14.csv`. Both use the [same endpoint and evaluation protocol](../docs/reproduction.md#longer-codes). The [earlier 1,000-update measurements](results/ecc/archive/length256_1000.csv) are kept separately and excluded from both exports.
+
+The 4D and TF-Bind-8 results use full terminal probabilities. The 8D TV is computed on reward histograms. In the main QC-LDPC figure, quality is measured on the selected code, while degree entropy and the two-round Weisfeiler–Lehman Vendi score use all 64 raw proposals. In Appendix F.11, mean proposal BLER and degree entropy use only valid proposals within each library. The selected code is tested independently. [Aggregation code](../analysis/aggregate.py) averages repeats within seeds before calculating sample standard deviations.
