@@ -1,6 +1,6 @@
 # Temperature-Conditional GFlowNets via Convex Doob Potentials
 
-**Junyu Fan · Tiago Silva · Salem Lahlou**
+**Junyu Fan · Tiago da Silva · Salem Lahlou**
 
 [Quick start](#quick-start) · [Model API](#model-api) · [Figures and tables](paper/index.md) · [Training](docs/reproduction.md) · [Citation](CITATION.cff)
 
@@ -64,6 +64,6 @@ The reusable package lives in [src/doob_gfn](src/doob_gfn). The [task adapters](
 
 ## Citation and license
 
-Please cite *Temperature-Conditional GFlowNets via Convex Doob Potentials*, by Junyu Fan, Tiago Silva and Salem Lahlou. Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
+Please cite *Temperature-Conditional GFlowNets via Convex Doob Potentials*, by Junyu Fan, Tiago da Silva and Salem Lahlou. Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
 Code is distributed under the [MIT License](LICENSE). External datasets and dependencies retain their own terms.
