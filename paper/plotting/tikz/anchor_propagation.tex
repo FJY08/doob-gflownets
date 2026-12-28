@@ -1,0 +1,56 @@
+% One-page vector figure. Compile with pdflatex, xelatex or tectonic.
+% In the manuscript use \includegraphics[width=0.7\textwidth]{figures/anchor_propagation.pdf}
+\documentclass[10pt]{article}
+\usepackage[paperwidth=336pt,paperheight=128pt,margin=0pt,noheadfoot]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{Ink}{HTML}{18212B}
+\definecolor{Edge}{HTML}{394554}
+\definecolor{Fixed}{HTML}{0072B2}
+\definecolor{Free}{HTML}{C8560A}
+\definecolor{Rule}{HTML}{CCD3DA}
+\begin{document}
+\noindent
+\begin{tikzpicture}[
+  x=1pt,y=1pt,inner sep=0pt,outer sep=0pt,text=Ink,
+  state/.style={circle,minimum size=20pt,draw=Edge,fill=white,
+    line width=.86pt,outer sep=.43pt,font=\large,text height=5.8pt,text depth=.4pt},
+  terminal/.style={state,rectangle,rounded corners=2.8pt,draw=Fixed,fill=Fixed,text=white},
+  free/.style={draw=Free,fill=Free!9},
+  pinned/.style={draw=Fixed,fill=Fixed!9},
+  edgepath/.style={draw=Edge,line width=.82pt,shorten <=1.4pt,shorten >=1.8pt,
+    -{Stealth[length=4.8pt,width=4.2pt]}},
+  newpath/.style={edgepath,draw=Fixed,line width=1.5pt,
+    -{Stealth[length=5.9pt,width=5.2pt]}}
+]
+  \path[use as bounding box] (0,0) rectangle (336,127);
+  \draw[Rule,line width=.47pt] (168,30) -- (168,122);
+  \foreach \cx/\kind in {82/free,254/pinned}{
+    \begin{scope}[shift={(\cx,76)}]
+      \node[state] (r) at (-55,0) {$r$};
+      \node[state,\kind] (u) at (0,21) {$u$};
+      \node[state,\kind] (v) at (0,-21) {$v$};
+      \node[terminal] (x) at (55,21) {$x$};
+      \node[terminal,text depth=1.85pt] (y) at (55,-21) {$y$};
+      \draw[edgepath] (r) -- (u);
+      \draw[edgepath] (r) -- (v);
+      \draw[edgepath] (u) -- (x);
+      \draw[edgepath] (v) -- (y);
+      \ifnum\cx>168
+        \draw[newpath] (u) -- (v);
+      \fi
+    \end{scope}
+  }
+  \node at (82,119) {(a) Free common shift};
+  \node at (254,119) {(b) Anchor propagation};
+  \node at (82,32) {$\delta(u)=\delta(v)={\color{Free}\Delta(\beta)}$};
+  \node at (254,32) {$\delta(x)=0\Rightarrow \delta(v)=0\Rightarrow \delta(u)=0$};
+  \draw[Rule,line width=.45pt] (8,21) -- (328,21);
+  \node[font=\small] at (168,10) {%
+    \tikz[baseline=-.45pt]\fill[Fixed,rounded corners=1pt] (0,0) rectangle (7pt,7pt);%
+    \hspace{4pt}Known terminal potential\hspace{24pt}%
+    $\delta(s)=G_\theta(s,\beta)-G^\star(s,\beta)$};
+\end{tikzpicture}%
+\end{document}

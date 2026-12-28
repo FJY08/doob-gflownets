@@ -1,0 +1,18 @@
+{
+  "environments": {
+    "grid8d": {
+      "D": 8,
+      "H": 10
+    }
+  },
+  "reference_chunk": 131072,
+  "landscape_seed": 914091,
+  "histogram_bins": 50,
+  "evaluation_betas": [
+    0,
+    8,
+    24,
+    48
+  ],
+  "samples_per_beta": 16384
+}

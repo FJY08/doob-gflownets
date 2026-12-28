@@ -1,0 +1,242 @@
+[
+  {
+    "task": "k4_test1",
+    "seed": 97111,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97111,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97111,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97111,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97111,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97111,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97111,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97111,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97111,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97111,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97112,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97112,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97112,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97112,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97112,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97112,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97112,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97112,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97112,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97112,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97113,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97113,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97113,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97113,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k4_test1",
+    "seed": 97113,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97113,
+    "method": "c0",
+    "pb": "state_only",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97113,
+    "method": "hybrid",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97113,
+    "method": "logit",
+    "pb": "temperature_conditioned",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97113,
+    "method": "p0",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  },
+  {
+    "task": "k16_test1",
+    "seed": 97113,
+    "method": "layer",
+    "pb": "fixed",
+    "lr": 0.001,
+    "recipe": "narrow_uniform"
+  }
+]

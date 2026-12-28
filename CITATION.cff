@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the accompanying paper."
+title: "Temperature-Conditional GFlowNets via Convex Doob Potentials"
+type: software
+authors:
+  - family-names: Fan
+    given-names: Junyu
+  - family-names: Silva
+    given-names: Tiago
+  - family-names: Lahlou
+    given-names: Salem
+repository-code: "https://github.com/FJY08/doob-gflownets"
+license: MIT
+version: "0.1.0"

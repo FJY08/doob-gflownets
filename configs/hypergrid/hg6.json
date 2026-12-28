@@ -1,0 +1,3607 @@
+{
+  "name": "hg6",
+  "B": 6,
+  "steps": 15000,
+  "batch": 128,
+  "beta_count": 4,
+  "id_betas": [
+    0,
+    1.0,
+    2.0,
+    3.0,
+    4.5,
+    6
+  ],
+  "evaluation_betas": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    12.5,
+    13.0,
+    13.5,
+    14.0,
+    14.5,
+    15.0,
+    15.5,
+    16.0,
+    16.5,
+    17.0,
+    17.5,
+    18.0,
+    18.5,
+    19.0,
+    19.5,
+    20.0,
+    20.5,
+    21.0,
+    21.5,
+    22.0,
+    22.5,
+    23.0,
+    23.5,
+    24.0,
+    24.5,
+    25.0,
+    25.5,
+    26.0,
+    26.5,
+    27.0,
+    27.5,
+    28.0,
+    28.5,
+    29.0,
+    29.5,
+    30.0,
+    30.5,
+    31.0,
+    31.5,
+    32.0,
+    32.5,
+    33.0,
+    33.5,
+    34.0,
+    34.5,
+    35.0,
+    35.5,
+    36.0,
+    36.5,
+    37.0,
+    37.5,
+    38.0,
+    38.5,
+    39.0,
+    39.5,
+    40.0,
+    40.5,
+    41.0,
+    41.5,
+    42.0,
+    42.5,
+    43.0,
+    43.5,
+    44.0,
+    44.5,
+    45.0,
+    45.5,
+    46.0,
+    46.5,
+    47.0,
+    47.5,
+    48.0,
+    48.5,
+    49.0,
+    49.5,
+    50.0,
+    50.5,
+    50.880390607815634,
+    51.0,
+    51.5,
+    52.0,
+    52.5,
+    53.0,
+    53.5,
+    53.93362809174779,
+    54.0,
+    54.5,
+    55.0,
+    55.5,
+    56.0,
+    56.5,
+    57.0,
+    57.17008467093304,
+    57.5,
+    58.0,
+    58.5,
+    59.0,
+    59.5,
+    60.0,
+    60.5,
+    60.60075498206181,
+    61.0,
+    61.5,
+    62.0,
+    62.5,
+    63.0,
+    63.5,
+    64.0,
+    64.23729342949656,
+    64.5,
+    65.0,
+    65.5,
+    66.0,
+    66.5,
+    67.0,
+    67.5,
+    68.0,
+    68.09205377670112,
+    68.5,
+    69.0,
+    69.5,
+    70.0,
+    70.5,
+    71.0,
+    71.5,
+    72.0,
+    72.17813111347795,
+    72.5,
+    73.0,
+    73.5,
+    74.0,
+    74.5,
+    75.0,
+    75.5,
+    76.0,
+    76.5,
+    76.50940634158103,
+    77.0,
+    77.5,
+    78.0,
+    78.5,
+    79.0,
+    79.5,
+    80.0,
+    80.5,
+    81.0,
+    81.1005933298277,
+    81.5,
+    82.0,
+    82.5,
+    83.0,
+    83.5,
+    84.0,
+    84.5,
+    85.0,
+    85.5,
+    85.96728889890086,
+    86.0,
+    86.5,
+    87.0,
+    87.5,
+    88.0,
+    88.5,
+    89.0,
+    89.5,
+    90.0,
+    90.5,
+    91.0,
+    91.12602580564604,
+    91.5,
+    92.0,
+    92.5,
+    93.0,
+    93.5,
+    94.0,
+    94.5,
+    95.0,
+    95.5,
+    96.0,
+    96.59432890685747,
+    102.39077469334845,
+    108.5350543965503,
+    115.04804088202077,
+    121.9518595571075,
+    129.26996353364802,
+    137.02721330104364,
+    145.24996118036609,
+    153.9661408463976,
+    163.20536222172228,
+    172.99901206523475,
+    183.38036059677822,
+    192.0,
+    194.38467452012856,
+    206.049336828276,
+    218.4139737980012,
+    231.5205896051565,
+    245.41370901796134,
+    260.14052865305587,
+    275.75107730814875,
+    292.29838591592863,
+    309.8386676965935,
+    328.43150912099725,
+    348.1400723331397,
+    369.03130971965294,
+    384.0,
+    391.1761913552028,
+    414.6499460964657,
+    439.53231714370577,
+    465.9078329381261,
+    493.8660943152661,
+    523.5020788899387,
+    554.9164637067416,
+    588.2159672522243,
+    623.5137119905681,
+    660.9296086543577,
+    700.5907635959261,
+    742.6319105830946,
+    768.0,
+    787.1958685061725,
+    834.4340265510986,
+    884.5068584869231,
+    937.5844678147199,
+    993.847165629873,
+    1000.0,
+    1053.4860831607998,
+    1116.7038210649844,
+    1183.7151376880556,
+    1250.0,
+    1254.7476786240113,
+    1330.0427500549922,
+    1409.8561384977356,
+    1494.4589797414878,
+    1500.0,
+    1584.1386799292613,
+    1679.1998919114637,
+    1779.9655501886891,
+    1886.7779679594996,
+    2000.0
+  ],
+  "recipes": {
+    "k16": {
+      "c0": "narrow_uniform",
+      "hybrid": "narrow_uniform",
+      "layer": "narrow_uniform",
+      "logit": "narrow_uniform",
+      "p0": "narrow_uniform"
+    },
+    "k4": {
+      "c0": "narrow_uniform",
+      "hybrid": "narrow_uniform",
+      "layer": "narrow_uniform",
+      "logit": "narrow_uniform",
+      "p0": "narrow_uniform"
+    }
+  },
+  "data": {
+    "k4_test3": {
+      "path": "configs/hypergrid/maps/k4_test3.npy",
+      "sha256": "4044fb4daf0894d8b15774dc300b75c2ff60b1d83d08b607deb1e36ccfc913a2",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k16_test1": {
+      "path": "configs/hypergrid/maps/k16_test1.npy",
+      "sha256": "c1e516c32a727ae0bd96689a0d23d24bc9c1f99689f36867bdd637cc2f37909b",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k4_test4": {
+      "path": "configs/hypergrid/maps/k4_test4.npy",
+      "sha256": "ae204b1d834240070a10f881f204d6741b23a09d4867c06774660ebe7a20fabc",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k4_equal": {
+      "path": "configs/hypergrid/maps/k4_equal.npy",
+      "sha256": "5dff073d9f107b56215a3d4d589e937cc8b1bfa1b1fbb430e84722628e9cd3b4",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k16_test2": {
+      "path": "configs/hypergrid/maps/k16_test2.npy",
+      "sha256": "5c94d542c0af5201732b1bc2b66e0c6933ea80ce7a7ee5debde6fb9b842a4ee6",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k4_test2": {
+      "path": "configs/hypergrid/maps/k4_test2.npy",
+      "sha256": "cb7b6872ff0828e08fca249d78823cdebf3e31da9cb9720aa43290b8e1b9bd28",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k16_equal": {
+      "path": "configs/hypergrid/maps/k16_equal.npy",
+      "sha256": "c40c29fe2c51c8a23a6b884c69ac08b383773e63eb9d5b29cbf76a5f2242d10e",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k16_test4": {
+      "path": "configs/hypergrid/maps/k16_test4.npy",
+      "sha256": "bec4a9d8776917f3f7b3fcf2f7fa6590ffeb4455a428400402f61e8d005b4bd3",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k4_test1": {
+      "path": "configs/hypergrid/maps/k4_test1.npy",
+      "sha256": "a8356bc4a2c32647d1e538c35c00f2d9cf253d3be091d46213f318e405cd24d2",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    },
+    "k16_test3": {
+      "path": "configs/hypergrid/maps/k16_test3.npy",
+      "sha256": "f6f2658bf73bb8b22727fb9717807f732e2684e994acf93ebda3b62614f52eca",
+      "profile": {
+        "max_length": 61,
+        "namespace": 4,
+        "stop_bias": -2.0794415416798357
+      }
+    }
+  },
+  "temperature_scale": 1,
+  "development": [
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "c0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96201,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96202,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "p0",
+      "seed": 96203,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_equal",
+      "family": "k16",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "layer",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96201,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96202,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_equal",
+      "family": "k4",
+      "method": "logit",
+      "seed": 96203,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    }
+  ],
+  "confirmation": [
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test1",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test2",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test3",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k16_test4",
+      "family": "k16",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test1",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test2",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test3",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95301,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95302,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95303,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95304,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "hybrid",
+      "seed": 95305,
+      "pb": "fixed",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "c0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.0003,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "p0",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95301,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95302,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95303,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95304,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "layer",
+      "seed": 95305,
+      "pb": "state_only",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95301,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95302,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95303,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95304,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    },
+    {
+      "task": "k4_test4",
+      "family": "k4",
+      "method": "logit",
+      "seed": 95305,
+      "pb": "temperature_conditioned",
+      "lr": 0.001,
+      "recipe": "narrow_uniform"
+    }
+  ],
+  "selection_policy": "ID-only mean over three development seeds; 4 candidates per Doob, 6 per non-Doob baseline",
+  "pb_modes": [
+    "fixed",
+    "state_only",
+    "temperature_conditioned"
+  ],
+  "topology": {
+    "path": "configs/hypergrid/topology.npz",
+    "sha256": "ae63c7da2aa356380c240ee1533d054670a8f66230bd11406b3aa72cac718e65"
+  }
+}
