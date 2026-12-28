@@ -46,17 +46,17 @@ For the two editable diagrams, compile the corresponding .tex file from [plottin
 | 5–6 | 8D mean rewards and histogram TV | [Reward statistics](results/hg8d), 50 bins, 16,384 draws per seed and temperature |
 | 7–8 | Trained and oracle errors, numerical bounds | [Oracle summaries](results/oracle). The [refit script](../scripts/refit_oracle.py) starts at saved response windows. |
 | 9 | Placement and width | [Sensitivity](results/basis/sensitivity.csv), far OOD at 50, 52, …, 96 |
-| 10 | Slope error and response interventions at 96 | [Interventions](results/slopes/intervention_means.csv), [per-run TV and KL](results/slopes/components.csv) |
-| 11 | Convex slope error by training bound | [Per bound](results/slopes/per_bound.csv), far OOD at 48.5, 49, …, 96 |
+| 10 | Slope error and response interventions at 96 | [Interventions](results/slopes/intervention_means.csv), [per-run TV and KL](results/slopes/components.csv), [D.5 weighting and replacements](../docs/reproduction.md#slope-errors-and-response-interventions) |
+| 11 | Convex slope error by training bound | [Per bound](results/slopes/per_bound.csv), far OOD at 48.5, 49, …, 96. The [boundary correlations](results/slopes/boundary.csv) use weights at the training bound. |
 | 12 | TF-Bind-8 | [Exact metrics](results/tfbind8/per_seed_metrics.csv) |
-| 13 | QC-LDPC overview | [ECC results](results/ecc), including [matched-quality subsets](results/ecc/quality_band.csv) and [both longer codes](results/ecc/longer.csv) at 5,000 updates over three seeds |
-| 14 | Length 256, 5,000 updates | [Selected-code test BLER](results/ecc/longer.csv) for Convex Doob at 8×, PPO and GA. The Table 13 export also includes Convex at 1×. |
+| 13 | QC-LDPC overview | [ECC results](results/ecc), including [matched-quality measurements](results/ecc/quality_band.csv), [F.7 sampling details](../docs/reproduction.md#diversity-at-matched-quality) and [both longer codes](results/ecc/longer.csv) |
+| 14 | Lengths 192 and 256, 5,000 updates | [Three seeds per setting](results/ecc/longer.csv). Mean proposal BLER, selected-code test BLER and degree-composition entropy for Convex Doob at 1× and 8×, PPO and GA. |
 | 15 | Lifting and training simulation noise | [Noise controls](results/ecc/noise.csv), one training seed |
 | 16 | Candidate counts, actual frames and runtime | [Resource records](results/ecc/timing.csv), training counters exclude initialization and monitoring, recorded wall time includes both |
 | 17 | Conditioned vs. independent backward policies | [Paired TV](results/doob_pb.csv), five seeds on each of four maps per row |
 
 Algorithms 1 and 2 are implemented through the [policy heads](../src/doob_gfn/potentials/__init__.py) and [trajectory sampler and TB update](../src/doob_gfn/finite/training.py). The [5 × 5 example](../examples/tiny_hypergrid.py) runs the loop end to end.
 
-For Appendix F.11, run `python scripts/reproduce.py --table 13` for `table_13_longer.csv` and `python scripts/reproduce.py --table 14` for `table_14.csv`. Both use the [same endpoint and evaluation protocol](../docs/reproduction.md#longer-codes). The [earlier 1,000-update measurements](results/ecc/archive/length256_1000.csv) are kept separately and excluded from both exports.
+For Appendix F.11, run `python scripts/reproduce.py --table 14` to write all eight rows to `table_14.csv` in paper order, with the mean and sample standard deviation of each metric. The Table 13 overview also exports `table_13_longer.csv`, which includes valid proposal counts. Both use the [same endpoint and evaluation protocol](../docs/reproduction.md#longer-codes). The [earlier 1,000-update measurements](results/ecc/archive/length256_1000.csv) are kept separately and excluded from both exports.
 
 The 4D and TF-Bind-8 results use full terminal probabilities. The 8D TV is computed on reward histograms. In the main QC-LDPC figure, quality is measured on the selected code, while degree entropy and the two-round Weisfeiler–Lehman Vendi score use all 64 raw proposals. In Appendix F.11, mean proposal BLER and degree entropy use only valid proposals within each library. The selected code is tested independently. [Aggregation code](../analysis/aggregate.py) averages repeats within seeds before calculating sample standard deviations.

@@ -112,13 +112,9 @@ def table(number):
         yield (
             "",
             summarize(
-                [
-                    r
-                    for r in read("ecc/longer.csv")
-                    if r["length"] == "256" and (r["method"] != "c0" or r["ratio"] == "8")
-                ],
+                read("ecc/longer.csv"),
                 "length updates method ratio",
-                "selected_test_bler",
+                "mean_valid_calibration_bler selected_test_bler degree_entropy_bits",
             ),
         )
     if number == 15:

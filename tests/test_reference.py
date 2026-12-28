@@ -1,3 +1,4 @@
+import csv
 import json
 import pytest
 import numpy as np
@@ -5,7 +6,7 @@ from analysis.aggregate import read, group, by_seed, hg_curves, mismatch
 from analysis.diversity import diversity
 from experiments.backend import read_spec
 from experiments.integrity import complete_curve, read_metrics, validate_checkpoint, IDENTITY_FIELDS
-from paper.tables.export import table
+from paper.tables.export import export, table
 from scripts.reproduce import verify
 
 
@@ -66,15 +67,35 @@ def test_long_code_endpoints():
     assert c8["degree_entropy_bits_mean"] == pytest.approx(4.30156038657)
     assert c8["valid_mean"] == 64
 
-    selected = list(dict(table(14))[""])
-    assert [(r["method"], r["ratio"]) for r in selected] == [("c0", "8"), ("ppo", ""), ("ga", "")]
-    assert all(r["length"] == "256" and r["updates"] == "5000" for r in selected)
-    assert [r["selected_test_bler_mean"] for r in selected] == pytest.approx(
-        [0.062856674194, 0.053539911906, 0.051640828451]
-    )
-    assert [r["selected_test_bler_sd"] for r in selected] == pytest.approx(
-        [0.000609313559, 0.001399862771, 0.001687701067]
-    )
+
+def test_table_14_export(tmp_path):
+    # Printed mean and sample SD for proposal BLER, selected test BLER and entropy.
+    expected = [
+        ("192", "c0", "1", 0.0854, 0.0001, 0.0777, 0.0014, 4.46, 0.21),
+        ("192", "c0", "8", 0.0841, 0.0013, 0.0751, 0.0020, 4.30, 0.13),
+        ("192", "ppo", "", 0.0696, 0.0076, 0.0650, 0.0071, 2.18, 1.76),
+        ("192", "ga", "", 0.0698, 0.0007, 0.0647, 0.0004, 2.59, 0.07),
+        ("256", "c0", "1", 0.0702, 0.0008, 0.0630, 0.0011, 3.92, 0.26),
+        ("256", "c0", "8", 0.0695, 0.0007, 0.0629, 0.0006, 3.66, 0.16),
+        ("256", "ppo", "", 0.0576, 0.0053, 0.0535, 0.0014, 1.18, 2.05),
+        ("256", "ga", "", 0.0574, 0.0006, 0.0516, 0.0017, 1.57, 0.35),
+    ]
+    export(14, tmp_path)
+    with (tmp_path / "table_14.csv").open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == len(expected)
+    metrics = ("mean_valid_calibration_bler", "selected_test_bler", "degree_entropy_bits")
+    for row, reference, overview in zip(rows, expected, dict(table(13))["_longer"], strict=True):
+        assert row["updates"] == "5000"
+        assert (row["length"], row["method"], row["ratio"]) == reference[:3]
+        # The CSV keeps full precision. Round only for comparison with the paper.
+        assert row == {key: str(overview[key]) for key in row}
+        printed = [
+            round(float(row[f"{metric}_{stat}"]), digits)
+            for metric, digits in zip(metrics, (4, 4, 2))
+            for stat in ("mean", "sd")
+        ]
+        assert printed == list(reference[3:])
 
 
 def test_diversity():

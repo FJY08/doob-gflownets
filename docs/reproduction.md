@@ -65,7 +65,7 @@ python scripts/train.py --experiment hg24 --map k16_equal --method convex_doob \
 python scripts/diagnose.py outputs/coverage/final.pt --output outputs/diagnostics.json
 ```
 
-To try a shape ablation, add `--ablation UF` (unconstrained), `CM` (convex monotone) or `SF` (bounded slope, nonconvex). Flexible Doob is a separate method. The diagnostic computes the exact field recursively with a uniform backward policy. At β = 96, the slope RMSE centers errors over siblings and weights actions and visited parents using the exact β = 24 policy. The KL direction is exact to learned or intervened. Oracle replacements use known OOD responses only for diagnosis.
+To try a shape ablation, add `--ablation UF` (unconstrained), `CM` (convex monotone) or `SF` (bounded slope, nonconvex). Flexible Doob is a separate method.
 
 For the dictionary study, replace `--bound 24` with `--dictionary k1` through `k24`, `uniform_centers` or `fixed_width` and use seeds 98411–98413. The [sweep](../paper/results/basis/k_sweep.csv) records whether a run was reused. Each configuration is counted once. Refit the saved oracle windows with
 
@@ -73,6 +73,18 @@ For the dictionary study, replace `--bound 24` with `--dictionary k1` through `k
 python -m pip install -e ".[oracle]"
 python scripts/refit_oracle.py --task k4_equal --output outputs/refit
 ```
+
+### Slope errors and response interventions
+
+Appendix D.5 uses the [exact recursion and diagnostics](../analysis/slopes.py) with a uniform backward policy. In Tables 10 and 11, evaluate the learned and exact potential derivatives at **β = 96**. Use the exact forward policy at **β = 24** for both centering and weighting, keeping these weights fixed across models and training bounds.
+
+1. For each decision state, compute the learned minus exact derivative for each legal successor, including the terminal copy reached by stopping.
+2. Subtract the action-probability-weighted mean error at that state. Average the squared centered errors using those same action probabilities.
+3. Weight each state by its exact visitation probability divided by the sum of visitation probabilities over all decision states. Take the square root of the weighted average to obtain `sibling_centered_rmse` for one checkpoint. Average the three seed RMSEs before multiplying by 1,000 for display.
+
+Table 10 retains the learned policy at the training bound B. For each successor, the linear increment is $(96-B)$ times its limiting slope. The nonlinear remainder is the full potential increment from B to 96 minus this linear increment. Replace either increment or both with their exact counterparts, then propagate the resulting policy to compute terminal TV at 96. The [partial replacements](../paper/results/slopes/components.csv) cover the sixteen-peak map at B = 24. The [full replacement](../paper/results/slopes/paired.csv) covers all 360 models. These diagnostics use exact OOD information. The reported KL direction is from the exact distribution to the learned or intervened distribution.
+
+Table 11 pairs the fixed-weight slope error with mean far-OOD TV at β = 48.5, 49, …, 96. For the separate [boundary diagnostic](../paper/results/slopes/boundary.csv), compute both derivatives and weights at β = B. For each map, correlate the three-seed means over the 12 bounds using Spearman's rank correlation. The rows with `seed=three_seed_means` and `tv_metric=tv_far48_5_to_96` give the two correlations quoted in D.5.
 
 ### 8D HyperGrid
 
@@ -103,8 +115,22 @@ For CPU checks the GFlowNet takes three updates, PPO or GA two, and simulation u
 - Calibration uses 65,536 frames per distinct valid lifted matrix. Each library independently selects its best candidate, then tests it on 262,144 fresh frames for Rayleigh or 1,048,576 for AWGN. An empty valid set receives score 1 with a null test BLER. The public evaluator tests the requested winners only. Historical evaluation batches also included additional budgets and previous winners, so the simulation draws may differ.
 - The [long-code and noise records](../paper/results/ecc) use a distinct budget of one library per seed, 262,144 calibration frames per distinct valid matrix and 1,048,576 independent test frames per winner. Their training launchers are outside this release.
 
+### Diversity at matched quality
+
+Appendix F.7 pools the four existing Rayleigh libraries of 64 proposals separately for each training seed and setting (Convex Doob at 1× or 8×, PPO, GA). Retain valid proposals with **calibration BLER in [0.115, 0.120)**, using the original 65,536-frame estimates. Repeated draws keep their multiplicity. The yield is the eligible count divided by 256. The band was chosen after inspecting the counts.
+
+Compare samples of 16 eligible proposals drawn uniformly without replacement. All 12 setting–seed pairs have at least 16 eligible proposals.
+
+- **Degree-composition entropy.** Compute the exact expected empirical Shannon entropy in bits. If a column-degree histogram occurs $c$ times among $N$ eligible proposals, its count $X$ in a sample of 16 follows a hypergeometric distribution with population size $N$, category size $c$ and sample size 16. Sum $-\mathbb{E}[(X/16)\log_2(X/16)]$ over histogram categories, with zero contribution at $X=0$.
+- **WL Vendi score.** Use the [normalized Weisfeiler–Lehman kernel](../analysis/diversity.py) with separate check and variable labels and two refinement rounds. Average the Vendi scores of 256 independently drawn subsets of size 16 per setting and seed.
+- **Independent quality check.** Each distinct valid lifted code receives 262,144 fresh test frames. Average these test scores over the full eligible set, counting repeated draws. Only the calibration scores determine eligibility.
+
+Run `python scripts/reproduce.py --table 13` to export the [per-seed measurements](../paper/results/ecc/quality_band.csv) as `table_13_matched.csv`. Group by `case` and report the mean and sample standard deviation over three training seeds. The `wl_rarefaction_mcse` column measures uncertainty from subsampling within one seed. The archive contains the resulting measurements and excludes the original candidate pools.
+
 ### Longer codes
 
 Appendix F.11 compares two ways of increasing the code length on Rayleigh at 5.5 dB. The length-192 codes use a 12 × 24 base matrix with lift 8. The length-256 codes use an 8 × 16 base matrix with lift 16. For each length, Convex Doob, PPO and GA use the same three seeds (97271–97273). Each run uses 5,000 updates of 32 training proposals, or 160,000 in total, plus separate initialization and monitoring. Each simulated valid training code uses 16,384 frames. The length-256 runs continued from the original 1,000-update checkpoints. Some runs used both RTX 5000 Ada and A100 GPUs, so these tables make no hardware-matched timing comparison.
 
-Each seed contributes a separate 64-proposal library per setting. Convex at 1× and 8× uses the same trained model with different sampling temperatures. The [per-seed file](../paper/results/ecc/longer.csv) counts valid proposals without replacing invalid draws. Within each library, `mean_valid_calibration_bler` averages the calibration scores of valid proposals, including repeated draws. The code with the lowest calibration BLER goes to independent testing for `selected_test_bler`. The Shannon entropy `degree_entropy_bits` uses the distribution of column-degree histograms among valid proposals. Average these metrics over the three seeds with equal weight and use the sample standard deviation. The short-code diversity panels instead use the full raw library.
+Each seed contributes a separate 64-proposal library per setting. Convex at 1× and 8× uses the same trained model with different sampling temperatures. The [per-seed file](../paper/results/ecc/longer.csv) counts valid proposals without replacing invalid draws. Within each library, `mean_valid_calibration_bler` averages the calibration scores of valid proposals, including repeated draws. The code with the lowest calibration BLER goes to independent testing for `selected_test_bler`. The Shannon entropy `degree_entropy_bits` uses the distribution of column-degree histograms among valid proposals. Average these metrics over the three seeds with equal weight and use the sample standard deviation.
+
+Run `python scripts/reproduce.py --table 14` to generate `table_14.csv` with four rows per length in paper order (Convex Doob 1×, Convex Doob 8×, PPO, GA). The CSV retains full precision. For the printed table, round both BLER columns to four decimal places and entropy to two.
